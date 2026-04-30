@@ -13,10 +13,10 @@ import org.slf4j.LoggerFactory;
  */
 public abstract class Account {
 
-  /** Hằng số định danh loại tài khoản vãng lai. */
+
   public static final String CHECKING_TYPE = "CHECKING";
 
-  /** Hằng số định danh loại tài khoản tiết kiệm. */
+
   public static final String SAVINGS_TYPE = "SAVINGS";
 
   private static final Logger logger = LoggerFactory.getLogger(Account.class);
@@ -185,6 +185,7 @@ public abstract class Account {
     Account other = (Account) obj;
     return this.accountNumber == other.accountNumber;
   }
+  int MyVariable = 1;  // Lỗi: tên biến phải viết thường (camelCase)
 
   @Override
   public int hashCode() {
