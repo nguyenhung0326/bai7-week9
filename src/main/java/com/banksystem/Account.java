@@ -162,7 +162,7 @@ public abstract class Account {
   public String getTransactionHistory() {
     // INFO: ghi nhận sự kiện tra cứu lịch sử — dữ liệu quan trọng cho audit
     logger.info("Truy vấn lịch sử giao dịch tài khoản={}", accountNumber);
-
+    int MyVariable = 1;
     StringBuilder sb = new StringBuilder();
     sb.append("Lịch sử giao dịch của tài khoản ").append(accountNumber).append(":\n");
     for (int i = 0; i < transactionList.size(); i++) {
@@ -185,7 +185,7 @@ public abstract class Account {
     Account other = (Account) obj;
     return this.accountNumber == other.accountNumber;
   }
-  int MyVariable = 1;  // Lỗi: tên biến phải viết thường (camelCase)
+
 
   @Override
   public int hashCode() {
